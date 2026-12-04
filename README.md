@@ -6,19 +6,21 @@
 
 ## Implementations (Roadmap)
 
-This repo is moving from curation to implementation. Each implementation will include
-code, steps to reproduce, and benchmarks on real hardware.
+This repo is moving from curation to implementation, covering TinyML and edge AI.
+Each item will include code, steps to reproduce, and benchmarks on real hardware.
 
-| Order | Paper | What will be built | Status |
+| Order | Work | What will be done | Status |
 | --- | --- | --- | --- |
-| 1 | TinyOL: TinyML with Online-Learning on Microcontrollers | On-device training of an added layer on streaming data | Planned |
-| 2 | TinyReptile: TinyML with Federated Meta-Learning | Meta-learning across small devices, building on 1 | Planned |
-| 3 | TinyProp: Adaptive Sparse Backpropagation | Port to a microcontroller and compare with full backpropagation | Planned |
-| 4 to 6 | To be chosen | Suggestions welcome through issues | Open |
+| 1 | TinyOL: online learning on microcontrollers | Implement on-device training of an added layer | Planned |
+| 2 | TinyReptile: federated meta-learning | Implement meta-learning across small devices | Planned |
+| 3 | TinyProp: adaptive sparse backpropagation | Port to a microcontroller and compare with full backpropagation | Planned |
+| 4 | FastVLM: vision encoding for vision language models | Deploy and benchmark on edge boards | Planned |
+| 5 | MobileCLIP2: image-text models | Deploy and benchmark on edge boards | Planned |
+| 6 | Community pick | Suggestions welcome through issues | Open |
 
-**Benchmarks reported:** accuracy, latency, RAM, flash, and energy where it can be measured.
+**Benchmarks reported:** accuracy, latency, memory use, and energy where it can be measured.
 
-**For each paper:** results are compared with the original, and any differences are explained.
+**For each item:** results are compared with the original where possible, and differences are explained.
 
 This is a list of interesting papers, projects, articles and talks about TinyML.
 
